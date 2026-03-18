@@ -1,0 +1,101 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f9f9f9;
+color:#333;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#1f2937;
+padding:20px 60px;
+color:white;
+}
+
+.navbar ul{
+display:flex;
+list-style:none;
+}
+
+.navbar li{
+margin-left:20px;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+.navbar a:hover{
+color:#38bdf8;
+}
+
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:80px 20px;
+background:linear-gradient(120deg,#38bdf8,#6366f1);
+color:white;
+}
+
+.hero span{
+font-weight:600;
+}
+
+
+/* SECTIONS */
+
+.section{
+padding:60px 80px;
+text-align:center;
+}
+
+.section h2{
+margin-bottom:30px;
+}
+
+
+/* CARDS */
+
+.card{
+background:white;
+padding:25px;
+margin:15px auto;
+max-width:600px;
+border-radius:8px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+
+/* ACHIEVEMENTS */
+
+.achievement-list{
+list-style:none;
+}
+
+.achievement-list li{
+padding:10px;
+}
+
+
+/* FOOTER */
+
+footer{
+background:#1f2937;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
